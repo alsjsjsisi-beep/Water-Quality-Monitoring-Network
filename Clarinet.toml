@@ -5,23 +5,23 @@ authors = []
 telemetry = true
 cache_dir = '.\.cache'
 requirements = []
-[contracts.conservation-action-rewards]
-path = 'contracts/conservation-action-rewards.clar'
+[contracts.citizen-reporting-rewards]
+path = 'contracts/citizen-reporting-rewards.clar'
 clarity_version = 3
 epoch = 'latest'
 
-[contracts.contamination-detection-sensors]
-path = 'contracts/contamination-detection-sensors.clar'
+[contracts.compliance-audit-ledger]
+path = 'contracts/compliance-audit-ledger.clar'
 clarity_version = 3
 epoch = '3.2'
 
-[contracts.pollution-source-tracker]
-path = 'contracts/pollution-source-tracker.clar'
+[contracts.contamination-alerting-and-escalation]
+path = 'contracts/contamination-alerting-and-escalation.clar'
 clarity_version = 3
 epoch = '3.2'
 
-[contracts.usage-optimization-controller]
-path = 'contracts/usage-optimization-controller.clar'
+[contracts.sensor-data-ingestion]
+path = 'contracts/sensor-data-ingestion.clar'
 clarity_version = 3
 epoch = '3.2'
 [repl.analysis]
