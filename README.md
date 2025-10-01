@@ -2,18 +2,18 @@
 
 ## Overview
 
-The Water Quality Monitoring Network is a comprehensive blockchain-based system designed to track water quality, optimize usage patterns, and incentivize conservation efforts across multiple sectors including agriculture, industry, and municipal systems.
+A comprehensive blockchain-based system for monitoring water quality from watershed to tap, featuring real-time contamination detection, compliance auditing, and community engagement through tokenized rewards.
 
 ## System Architecture
 
-This distributed water quality monitoring system consists of four interconnected smart contracts that work together to provide a complete solution for water quality management:
+This watershed-to-tap sensing system consists of four interconnected smart contracts that provide contamination alerts, compliance auditing, and public transparency:
 
 ### Core Components
 
-1. **Contamination Detection Sensors** - Real-time monitoring and alerting system
-2. **Usage Optimization Controller** - Smart resource allocation and optimization
-3. **Pollution Source Tracker** - Automated identification and reporting system
-4. **Conservation Action Rewards** - Token-based incentive mechanism
+1. **Sensor Data Ingestion** - Ingest and normalize readings from turbidity, pH, and microbial sensors
+2. **Contamination Alerting and Escalation** - Threshold-based alerts with automated escalation workflows to utilities
+3. **Compliance Audit Ledger** - Tamper-evident records of sampling, incidents, and remediation steps
+4. **Citizen Reporting Rewards** - Token rewards for verified issue reports and community testing contributions
 
 ## Features
 
@@ -43,41 +43,41 @@ This distributed water quality monitoring system consists of four interconnected
 
 ## Smart Contracts
 
-### contamination-detection-sensors.clar
-Manages sensor networks that continuously monitor water quality parameters. Detects anomalies, triggers alerts, and maintains a comprehensive database of water quality measurements.
+### sensor-data-ingestion.clar
+Ingests and normalizes readings from turbidity, pH, and microbial sensors deployed throughout the water distribution network.
 
 **Key Functions:**
-- Sensor registration and management
-- Real-time data collection
-- Contamination threshold monitoring
-- Alert generation and distribution
+- Sensor registration and validation
+- Real-time data normalization
+- Data quality verification
+- Historical data storage
 
-### usage-optimization-controller.clar
-Optimizes water usage across different sectors by analyzing consumption patterns and implementing intelligent allocation strategies.
-
-**Key Functions:**
-- Usage pattern analysis
-- Resource allocation optimization
-- Efficiency recommendations
-- Cross-sector coordination
-
-### pollution-source-tracker.clar
-Automatically identifies and tracks pollution sources, enabling rapid response and mitigation efforts.
+### contamination-alerting-and-escalation.clar
+Monitors water quality thresholds and automatically escalates alerts to utility personnel based on contamination severity.
 
 **Key Functions:**
-- Source identification algorithms
-- Pollution event logging
-- Impact assessment
-- Mitigation tracking
+- Threshold monitoring for multiple parameters
+- Automated alert generation
+- Escalation workflow management
+- Utility notification system
 
-### conservation-action-rewards.clar
-Implements a token-based incentive system to reward water conservation efforts and pollution prevention initiatives.
+### compliance-audit-ledger.clar
+Maintains tamper-evident records of all sampling events, contamination incidents, and remediation activities for regulatory compliance.
 
 **Key Functions:**
-- Conservation activity tracking
-- Token distribution mechanisms
-- Achievement system
-- Community leaderboards
+- Immutable audit trail creation
+- Compliance report generation
+- Incident documentation
+- Regulatory data access
+
+### citizen-reporting-rewards.clar
+Manages community reporting system and distributes token rewards for verified water quality issue reports and testing contributions.
+
+**Key Functions:**
+- Citizen report submission
+- Report verification mechanisms
+- Token reward distribution
+- Community engagement tracking
 
 ## Technical Specifications
 
